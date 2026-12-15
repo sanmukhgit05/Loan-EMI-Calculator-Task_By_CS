@@ -32,7 +32,7 @@ export const EmiCalculator: React.FC<EmiCalculatorProps> = ({
   defaultInterestRate = 8.5,
   defaultTenure = 3,
   defaultTenureUnit = 'years',
-  defaultCurrency = 'USD',
+  defaultCurrency = 'INR',
   title = 'Loan EMI Calculator',
   onCalculate,
 }) => {
